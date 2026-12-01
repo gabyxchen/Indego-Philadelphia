@@ -1,0 +1,10 @@
+predictor,theme,measured as,status,note
+density_k,Demographics,Thousand residents per sq. mi. of land,kept,VIF 1.5
+median_age,Demographics,Median age (years),kept,VIF 1.2
+income_10k,Demographics,"Median household income ($10,000)",kept,VIF 2.6
+zero_car_pct,Demographics,Households without a vehicle (percentage points),kept,VIF 3.0
+bus_0_5mi,Transit,Bus stops within 0.5 mi,kept,VIF 4.2
+rail_0_5mi,Transit,Rail stations within 0.5 mi,dropped,has the same value (0) at every station; check the earlier step that builds it
+bike_km,Bike infrastructure,Km of bike network within 0.5 mi,kept,VIF 2.4
+park_pct,Recreation,Share of the 0.5-mi buffer that is park (%),kept,VIF 1.1
+dist_downtown_km,Location,Straight-line distance to City Hall (km),kept,VIF 3.1

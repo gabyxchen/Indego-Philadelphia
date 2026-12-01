@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Indego Station Performance and Expansion Suitability</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f5;--surface:#fff;--ink:#16293a;--muted:#55687a;--rule:#cfd9e1;--a:#0f6fb5;--b:#1f8a5f;--c:#c96f1a;--hi:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1b26;--surface:#172636;--ink:#e6edf3;--muted:#9bb0c2;--rule:#2b3f52;--a:#4aa3e0;--b:#46bf8c;--c:#eb9a4d;--hi:#0f1b26}}
+:root[data-theme="dark"]{--bg:#0f1b26;--surface:#172636;--ink:#e6edf3;--muted:#9bb0c2;--rule:#2b3f52;--a:#4aa3e0;--b:#46bf8c;--c:#eb9a4d;--hi:#0f1b26}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);height:100%}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Source Serif 4",Georgia,serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:30}
+[hidden]{display:none!important}
+h1,h2,h3,.ui{font-family:"Public Sans",system-ui,sans-serif}
+a{color:var(--a)}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--rule)}
+.bar{max-width:1080px;margin:auto;display:flex;align-items:center;gap:8px;padding:10px 20px;flex-wrap:wrap}
+.brand{font:800 17px "Public Sans",sans-serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.nav{position:relative}
+.nav>button,.nav>a{font:600 15px "Public Sans",sans-serif;color:var(--ink);background:none;border:1px solid transparent;border-radius:6px;padding:8px 12px;cursor:pointer;text-decoration:none;display:inline-block}
+.nav>button:hover,.nav>a:hover,.nav>button[aria-expanded=true]{border-color:var(--rule);background:var(--bg)}
+.nav>a[aria-current=page]{border-bottom:3px solid var(--a);border-radius:6px 6px 0 0}
+.menu{position:absolute;right:0;top:calc(100% + 8px);width:min(780px,calc(100vw - 32px));background:var(--surface);border:1px solid var(--rule);border-radius:10px;box-shadow:0 12px 32px rgba(10,30,50,.18);padding:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;max-height:78vh;overflow:auto}
+.menu h3{font-size:14px;margin:0 0 6px;padding-left:10px;border-left:5px solid var(--lc)}
+.menu a{display:block;padding:4px 10px;color:var(--ink);text-decoration:none;font:400 14px/1.35 "Public Sans",sans-serif;border-radius:4px}
+.menu a:hover{background:var(--bg)}
+main{max-width:1080px;margin:auto;padding:32px 20px 64px}
+.hero h1{font-size:clamp(30px,5.5vw,52px);line-height:1.08;margin:8px 0 14px;font-weight:800;letter-spacing:-.02em;max-width:18ch}
+.hero p{max-width:62ch;font-size:19px;color:var(--muted)}
+.lede{max-width:62ch}
+h2{font-size:26px;margin:0 0 4px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;max-width:62ch}
+.line{--lc:var(--a);position:relative;display:flex;margin:6px 0 34px;padding-top:34px}
+.line::before{content:"";position:absolute;left:0;right:0;top:11px;height:8px;background:var(--lc);border-radius:4px}
+.line>b{position:absolute;left:0;top:-14px;font:800 14px "Public Sans",sans-serif;color:var(--lc)}
+.stop{flex:1;min-width:0;text-align:center;padding:0 6px;text-decoration:none;color:var(--ink);font:600 13px/1.3 "Public Sans",sans-serif;position:relative}
+.stop::before{content:"";position:absolute;left:50%;top:-30px;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:var(--hi);border:6px solid var(--lc)}
+.stop:hover{text-decoration:underline}.stop small{display:block;font-weight:400;color:var(--muted)}
+.lA{--lc:var(--a)}.lB{--lc:var(--b)}.lC{--lc:var(--c)}
+.sec{background:var(--surface);border:1px solid var(--rule);border-left:8px solid var(--lc);border-radius:8px;padding:20px 22px;margin:0 0 18px}
+.sec h3{font-size:20px;margin:0 0 2px}.sec .q{color:var(--muted);margin:0 0 10px;font-style:italic}
+.sec dl{margin:0;display:grid;grid-template-columns:86px 1fr;gap:6px 14px}.sec dt{font:600 14px "Public Sans",sans-serif;color:var(--lc)}.sec dd{margin:0}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:12px 0 30px}
+.kv div{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:12px 14px}.kv b{display:block;font:600 14px "Public Sans",sans-serif}
+.tw{overflow-x:auto;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--rule)}
+th{font:600 14px "Public Sans",sans-serif;background:var(--bg)}tr:last-child td{border-bottom:0}
+td:first-child{font:600 15px "Public Sans",sans-serif}
+footer{max-width:1080px;margin:auto;padding:0 20px 40px;color:var(--muted);font:400 14px "Public Sans",sans-serif}
+@media (max-width:700px){
+ .line{display:block;padding:0 0 0 38px;margin-bottom:26px}.line::before{left:8px;right:auto;top:30px;bottom:0;width:8px;height:auto}
+ .line>b{position:static;display:block;margin:0 0 8px -38px}
+ .stop{display:block;text-align:left;padding:6px 0 10px}.stop::before{left:-38px;top:8px;margin:0;width:22px;height:22px}
+ .sec dl{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:no-preference){.menu{animation:drop .15s ease-out}@keyframes drop{from{opacity:0;transform:translateY(-6px)}}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+ <a class="brand" href="#overview">Indego station analysis</a>
+ <nav class="nav" aria-label="Main">
+  <button id="mbtn" aria-expanded="false" aria-controls="menu">Analysis structure</button>
+  <div class="menu" id="menu" hidden></div>
+ </nav>
+ <div class="nav"><a href="#resources" id="reslink">Resources</a></div>
+</div></header>
+
+<main>
+<section id="p-home" class="page">
+ <div class="hero">
+  <h1>Where is Indego underused, and where should it grow?</h1>
+  <p>An analysis of Philadelphia bikeshare stations, January 2025 to September 2026. One track examines how existing stations perform. A second, built without any ridership data, finds areas suited to new stations. A third compares them.</p>
+ </div>
+ <h2 style="margin-top:36px">Analysis structure</h2>
+ <p class="sub">Three tracks, each a short run of steps. Select any step to read what it does, or open the menu above from any page.</p>
+ <div id="linemap"></div>
+ <h2>Settings that shape the results</h2>
+ <p class="sub">Each is a named constant in the notebook, so changing one re-runs everything that depends on it.</p>
+ <div class="kv">
+  <div><b>Study period</b>2025 Q1 to 2026 Q3</div>
+  <div><b>Low ridership</b>Bottom quartile of eligible stations (default)</div>
+  <div><b>Eligible station</b>At least 4 operating weeks</div>
+  <div><b>Event day</b>At least 10 trips and 3 times the station’s median day</div>
+  <div><b>High suitability</b>Top 20% of census tracts</div>
+  <div><b>Default factor weights</b>Population 0.20, jobs 0.20, zero-car 0.20, transit 0.15, bike 0.15, coverage gap 0.10</div>
+ </div>
+ <div id="sec-setup"></div>
+</section>
+
+<section id="p-a" class="page" hidden><h2>Existing station performance</h2><p class="sub">Which stations are underused, when, and what surrounds them.</p><div id="sec-a"></div></section>
+<section id="p-b" class="page" hidden><h2>Expansion suitability</h2><p class="sub">Which areas suit new stations, judged without using any existing ridership.</p><div id="sec-b"></div></section>
+<section id="p-c" class="page" hidden><h2>Comparing the two analyses</h2><p class="sub">The tracks were built independently, so agreement and disagreement both carry information.</p><div id="sec-c"></div>
+ <div class="tw"><table><thead><tr><th>Result</th><th>Planning response</th></tr></thead><tbody>
+ <tr><td>Low ridership and high suitability</td><td>Investigate barriers and prioritize improvements.</td></tr>
+ <tr><td>High suitability and no nearby station</td><td>Prioritize for expansion assessment.</td></tr>
+ <tr><td>Low ridership and low suitability</td><td>Investigate relocation, targeted programming, or other constraints.</td></tr></tbody></table></div>
+ <p class="sub" style="margin-top:14px">Overlap shows where two patterns coincide, not why.</p></section>
+
+<section id="p-res" class="page" hidden>
+ <h2>Resources</h2>
+ <p class="sub">Every dataset behind the analysis. Vintages differ from the 2025–2026 trip period, which the limitations note.</p>
+ <div class="tw"><table><thead><tr><th>Data</th><th>Type</th><th>Contents</th><th>Used for</th><th>Source</th></tr></thead><tbody>
+ <tr><td>Indego trip data</td><td>CSV</td><td>2025 Q1 to 2026 Q3: trip ID, start and end times, station IDs, coordinates</td><td>Station utilization and station locations</td><td><a href="https://www.rideindego.com/about/data/" target="_blank" rel="noopener">rideindego.com/about/data</a></td></tr>
+ <tr><td>Indego station information</td><td>CSV</td><td>Station ID, name, go-live date, active or inactive status</td><td>Operating windows for each station</td><td><a href="https://www.rideindego.com/about/data/" target="_blank" rel="noopener">rideindego.com/about/data</a></td></tr>
+ <tr><td>Census tracts</td><td>Shapefile</td><td>TIGER/Line 2024 (2020 tract boundaries): GEOID, polygons, land area</td><td>Analysis geography and density</td><td><a href="https://www2.census.gov/geo/tiger/TIGER2024/TRACT/tl_2024_42_tract.zip" target="_blank" rel="noopener">Census TIGER 2024</a></td></tr>
+ <tr><td>ACS</td><td>CSV, by API</td><td>2024 ACS 5-year estimates: population, median age, median household income, vehicles available, households</td><td>Demographics and zero-car households</td><td><a href="https://api.census.gov/data/2024/acs/acs5" target="_blank" rel="noopener">Census API</a></td></tr>
+ <tr><td>SEPTA transit stops</td><td>GeoJSON</td><td>Stop ID, name, coordinates, line (Fall 2026 stops). Service frequency is not in the file used</td><td>Bus and rail access</td><td><a href="https://opendataphilly.org/datasets/septa-routes-stops-locations/" target="_blank" rel="noopener">OpenDataPhilly</a></td></tr>
+ <tr><td>Bike lanes</td><td>GeoJSON</td><td>Bicycle network line geometry and lane classes</td><td>Bike infrastructure</td><td><a href="https://opendataphilly.org/datasets/bike-network/" target="_blank" rel="noopener">OpenDataPhilly</a></td></tr>
+ <tr><td>LODES WAC</td><td>CSV</td><td>Workplace block GEOID and total jobs (C000), summed to tracts</td><td>Employment density</td><td><a href="https://lehd.ces.census.gov/data/lodes/LODES8/pa/wac/" target="_blank" rel="noopener">LEHD LODES8</a></td></tr>
+ <tr><td>Parks (PPR properties)</td><td>GeoJSON</td><td>Park boundaries and use type</td><td>Park distance and access</td><td><a href="https://opendataphilly.org/datasets/ppr-properties/" target="_blank" rel="noopener">OpenDataPhilly</a></td></tr>
+ </tbody></table></div>
+</section>
+</main>
+<footer>CPLN 6720 Geospatial Data Science in Python, final project. Gab Chen.</footer>
+
+<script>
+const D=[
+ {p:"setup",l:"Setup",t:"Setup and data preparation",items:[
+  ["setup","0–1","Setup and data preparation","Can every result be reproduced from the raw files?","All paths and thresholds are set once. Source files are cleaned: IDs standardized, one projected coordinate system in meters, duplicate trips and stations removed, trips clipped to the study period.","A clean station list and trip table, with a count of every row dropped."]]},
+ {p:"a",l:"Part A: Existing stations",c:"lA",items:[
+  ["a-utilization","2","Measure station utilization","How heavily is each station used?","Departures divided by operating weeks. A station’s window comes from its go-live date and status, then its trip activity. Active stations with no trips are kept, since they are real low performers.","Trips per active week for every station."],
+  ["a-patterns","3","Classify ridership patterns","Is a station quiet on weekdays, weekends, or always?","Weekday and weekend rates are compared with the bottom quartile of eligible stations. Unusually busy days flag occasional spikes. Each station receives one label.","Consistently low, weekday low, weekend low, occasionally high, or not low."],
+  ["a-demographics","4","Attach census demographics","Who lives around each station?","Stations are located from trip coordinates and matched to census tracts. ACS supplies population density, median age, income and zero-car households.","A demographic profile for each station."],
+  ["a-surroundings","5","Measure transit, parks and bike lanes","What is physically nearby?","Straight-line counts of bus stops and rail stations within 0.3 and 0.5 miles, park distance and access within 0.5 and 1 mile, and bike-lane length within 0.5 and 1 mile.","Transit, park and bike features per station."],
+  ["a-regression","6","Regression and diagnostics","Which surroundings go with higher or lower use?","Negative binomial regression with operating time as an offset, checked against Poisson and OLS models. Diagnostics cover fit, overlapping predictors and spatial clustering of errors.","Rate ratios per factor and an expected versus observed figure for each station. Associations, not causes."],
+  ["a-map","7","Station performance map","Where are the low-ridership stations?","An interactive map with one toggle layer per ridership type. Tooltips show rates and surroundings, and charts compare the types.","The station performance map."],
+  ["a-interpret","8","Interpret low ridership","What might explain it, and what could help?","Representative stations are written up in three parts: what the data shows, untested hypotheses, and interventions with the data needed to test them.","Station write-ups."]]},
+ {p:"b",l:"Part B: Expansion suitability",c:"lB",items:[
+  ["b-factors","9","Assemble expansion factors","What makes an area suitable, ignoring existing ridership?","Census tracts measured on population density, job density (LODES WAC), zero-car households, transit access, bike-lane density and the gap in station coverage. Higher always means more suitable.","Six raw factors per tract."],
+  ["b-scoring","10","Score each factor from 1 to 5","How can different units be compared?","Rank-based quintile scores put every factor on one scale. Ties, missing values and outliers are handled explicitly.","Six 1–5 scores per tract."],
+  ["b-index","11","Weighted suitability index","Do the results depend on the weights?","The index is the weighted average of the six scores. Because weights are a judgment, results are retested with equal, equity-first and connectivity-first weights, another scoring method, and each factor removed in turn.","A composite index, and the tracts that stay in the top 20% under every scenario."],
+  ["b-maps","12","Interactive suitability maps","What does each factor look like on the map?","One layer per factor and a composite layer, with hover details. Weight sliders redraw the composite in the notebook.","Suitability maps and web-ready GeoJSON."],
+  ["b-candidates","13","Prioritize candidate areas","Where should expansion be assessed first?","High-suitability tracts with no active station within 0.5 miles, but within 2 miles of the network, and at least 500 residents.","A ranked list of candidate areas, to be checked in the field before any site is proposed."]]},
+ {p:"c",l:"Part C: Comparison",c:"lC",items:[
+  ["c-compare","14","Compare the two analyses","Where do performance and suitability agree?","Each station takes its tract’s suitability. Low-ridership stations in high-suitability tracts, and high-suitability tracts without a station, are flagged.","A cross-analysis map and exported layers."],
+  ["c-results","15","Results and limitations","How far can the findings be trusted?","Headline numbers come from each run. Limitations cover station outages, data vintages, unmeasured dock availability, straight-line distances and subjective weights.","A summary of findings and the caveats that apply."]]}
+];
+const $=s=>document.querySelector(s),pages=[...document.querySelectorAll(".page")],R={overview:{page:"p-home"},resources:{page:"p-res"}};
+const pm={setup:"p-home",a:"p-a",b:"p-b",c:"p-c"};
+const esc=s=>s.replace(/[&<>]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[m]));
+let menu="",map="";
+D.forEach(g=>{
+ const box=$("#sec-"+g.p);
+ if(g.p!=="setup"){menu+=`<div><h3 style="--lc:var(--${g.c.slice(1).toLowerCase()})">${esc(g.l)}</h3>`;map+=`<div class="line ${g.c}"><b>${esc(g.l)}</b>`}
+ else menu+=`<div><h3 style="--lc:var(--muted)">${esc(g.l)}</h3>`;
+ g.items.forEach(([id,n,t,q,h,o])=>{
+  R[id]={page:pm[g.p],el:id};
+  menu+=`<a href="#${id}">${n}. ${esc(t)}</a>`;
+  if(g.p!=="setup")map+=`<a class="stop" href="#${id}">${esc(t)}<small>Step ${n}</small></a>`;
+  box.insertAdjacentHTML("beforeend",`<article class="sec ${g.c||""}" id="${id}" style="--lc:var(${g.c?"--"+g.c.slice(1).toLowerCase():"--muted"})"><h3>${n.includes("–")?"Steps":"Step"} ${n}. ${esc(t)}</h3><p class="q">${esc(q)}</p><dl><dt>How</dt><dd>${esc(h)}</dd><dt>Produces</dt><dd>${esc(o)}</dd></dl></article>`);
+ });
+ menu+="</div>";if(g.p!=="setup")map+="</div>";
+ if(g.p!=="setup")R["part-"+g.p]={page:pm[g.p]};
+});
+menu=`<div><h3 style="--lc:var(--muted)">Start here</h3><a href="#overview">Overview</a><a href="#resources">Resources</a></div>`+menu;
+$("#menu").innerHTML=menu;$("#linemap").innerHTML=map;
+const mb=$("#mbtn"),mn=$("#menu"),close=()=>{mn.hidden=true;mb.setAttribute("aria-expanded","false")};
+mb.onclick=()=>{const o=mn.hidden;mn.hidden=!o;mb.setAttribute("aria-expanded",String(o))};
+mn.addEventListener("click",e=>{if(e.target.closest("a"))close()});
+document.addEventListener("click",e=>{if(!e.target.closest(".nav"))close()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){close();mb.focus()}});
+function route(){
+ const h=location.hash.slice(1)||"overview",r=R[h]||R.overview;
+ pages.forEach(p=>p.hidden=p.id!==r.page);
+ $("#reslink").toggleAttribute("aria-current",r.page==="p-res");if(r.page==="p-res")$("#reslink").setAttribute("aria-current","page");
+ const t=r.el&&document.getElementById(r.el);
+ if(t)t.scrollIntoView({block:"start"});else window.scrollTo(0,0);
+}
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>

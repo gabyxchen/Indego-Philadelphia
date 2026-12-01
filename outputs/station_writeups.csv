@@ -1,0 +1,35 @@
+station_id,station_name,ridership_type,writeup
+3106,33rd & Dauphin,consistently low,"33rd & Dauphin (#3106) is classified as 'consistently low' (typical case).
+OBSERVED: 12.5 trips per active week (about the 11th percentile of eligible stations); 1.62 departures per weekday vs. 2.22 per weekend day. Within 0.5 mi: 73 bus stops, 0 rail stations, 4,927 m of bike lanes. Tract: n/a zero-car households, median income n/a.
+HYPOTHESES (untested): Low use on both weekdays and weekends suggests weak demand generators or poor placement. Few bike lanes nearby may make riding from this station feel unsafe or disconnected. Few nearby transit stops means little first/last-mile demand.
+CANDIDATE INTERVENTIONS: Prioritize lane connections or protected links to the nearest lane network. Strengthen SEPTA connections: wayfinding at stops, transfer promotions, or a closer station.
+DATA NEEDED TO TEST: Bike network connectivity and crash or stress data. SEPTA stop-level boardings."
+3233,Race & Franklin,consistently low,"Race & Franklin (#3233) is classified as 'consistently low' (largest shortfall vs. model).
+OBSERVED: 8.0 trips per active week (about the 6th percentile of eligible stations); 1.15 departures per weekday vs. 1.14 per weekend day. Within 0.5 mi: 113 bus stops, 0 rail stations, 12,354 m of bike lanes. Tract: 34% zero-car households, median income $102,670.
+The context model expects 132.0 trips per week, so the station runs at 0.06x expectation (strong context).
+HYPOTHESES (untested): Low use on both weekdays and weekends suggests weak demand generators or poor placement. Surroundings predict higher use than observed, so station-level problems are plausible (empty or full docks, outages, poor visibility).
+CANDIDATE INTERVENTIONS: Audit dock and bike availability and outage history; consider moving the station within the block or improving signage.
+DATA NEEDED TO TEST: Dock-level availability and maintenance logs (not in this data)."
+3440,Almond & Indiana,weekday low,"Almond & Indiana (#3440) is classified as 'weekday low' (typical case).
+OBSERVED: 23.8 trips per active week (about the 23rd percentile of eligible stations); 3.25 departures per weekday vs. 3.75 per weekend day. Within 0.5 mi: 52 bus stops, 0 rail stations, 3,681 m of bike lanes. Tract: 31% zero-car households, median income $59,983.
+The context model expects 27.0 trips per week, so the station runs at 0.88x expectation (weak context).
+HYPOTHESES (untested): Weekday (commute and errand) demand is thin while weekend use holds up. Few bike lanes nearby may make riding from this station feel unsafe or disconnected. Few nearby transit stops means little first/last-mile demand. Surroundings predict little demand, so low use may reflect the setting rather than the station.
+CANDIDATE INTERVENTIONS: Employer, campus, and school partnerships; commuter-oriented promotions. Prioritize lane connections or protected links to the nearest lane network. Strengthen SEPTA connections: wayfinding at stops, transfer promotions, or a closer station. Reassess siting only if low use persists after access improvements.
+DATA NEEDED TO TEST: LODES workplace counts and SEPTA boardings near the station. Bike network connectivity and crash or stress data. SEPTA stop-level boardings."
+3016,"11th & Poplar, John F. Street Community Center",weekend low,"11th & Poplar, John F. Street Community Center (#3016) is classified as 'weekend low' (typical case).
+OBSERVED: 29.3 trips per active week (about the 26th percentile of eligible stations); 4.55 departures per weekday vs. 3.29 per weekend day. Within 0.5 mi: 90 bus stops, 0 rail stations, 6,110 m of bike lanes. Tract: 46% zero-car households, median income $60,750.
+The context model expects 83.1 trips per week, so the station runs at 0.35x expectation (moderate context).
+HYPOTHESES (untested): The station serves weekday trips but does not draw recreational weekend use. Many households without cars could use the station, so cost or awareness may be the barrier.
+CANDIDATE INTERVENTIONS: Weekend programming and links to nearby parks, trails, or retail. Outreach on discounted memberships and cash-payment options.
+DATA NEEDED TO TEST: Trip purpose or destination patterns on weekends. Membership and pass-type mix by station."
+3326,M.L.K. Drive - Strawberry Mansion Bridge,occasionally high,"M.L.K. Drive - Strawberry Mansion Bridge (#3326) is classified as 'occasionally high' (typical case).
+OBSERVED: 27.6 trips per active week (about the 25th percentile of eligible stations); 2.68 departures per weekday vs. 7.09 per weekend day. Within 0.5 mi: 0 bus stops, 0 rail stations, 2,091 m of bike lanes. Tract: n/a zero-car households, median income n/a.
+HYPOTHESES (untested): Use is concentrated on a few event-like days; baseline demand is low. Few bike lanes nearby may make riding from this station feel unsafe or disconnected. Few nearby transit stops means little first/last-mile demand.
+CANDIDATE INTERVENTIONS: Event programming and temporary capacity (e.g., bike valet) rather than removal. Prioritize lane connections or protected links to the nearest lane network. Strengthen SEPTA connections: wayfinding at stops, transfer promotions, or a closer station.
+DATA NEEDED TO TEST: Event calendars for the dates flagged as event days. Bike network connectivity and crash or stress data. SEPTA stop-level boardings."
+3117,ParkWest Town Center,occasionally high,"ParkWest Town Center (#3117) is classified as 'occasionally high' (largest shortfall vs. model).
+OBSERVED: 21.2 trips per active week (about the 20th percentile of eligible stations); 3.02 departures per weekday vs. 3.07 per weekend day. Within 0.5 mi: 56 bus stops, 0 rail stations, 5,699 m of bike lanes. Tract: 57% zero-car households, median income $48,179.
+The context model expects 18.3 trips per week, so the station runs at 1.16x expectation (weak context).
+HYPOTHESES (untested): Use is concentrated on a few event-like days; baseline demand is low. Few bike lanes nearby may make riding from this station feel unsafe or disconnected. Few nearby transit stops means little first/last-mile demand. Many households without cars could use the station, so cost or awareness may be the barrier. Surroundings predict little demand, so low use may reflect the setting rather than the station.
+CANDIDATE INTERVENTIONS: Event programming and temporary capacity (e.g., bike valet) rather than removal. Prioritize lane connections or protected links to the nearest lane network. Strengthen SEPTA connections: wayfinding at stops, transfer promotions, or a closer station. Outreach on discounted memberships and cash-payment options. Reassess siting only if low use persists after access improvements.
+DATA NEEDED TO TEST: Event calendars for the dates flagged as event days. Bike network connectivity and crash or stress data. SEPTA stop-level boardings. Membership and pass-type mix by station."

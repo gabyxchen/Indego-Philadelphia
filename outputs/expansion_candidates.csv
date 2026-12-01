@@ -1,0 +1,10 @@
+priority_rank,GEOID,NAME,suitability_index,robust_all_scenarios,dist_to_station_mi,total_population,workplace_jobs,field_checks_needed
+1,42101019501,Census Tract 195.01; Philadelphia County; Pennsylvania,4.55,True,0.679033848917688,4539.0,2299.0,"street/sidewalk width, curb & ROW, bike access, community input"
+2,42101027800,Census Tract 278; Philadelphia County; Pennsylvania,4.45,True,1.464870646531085,4612.0,4702.0,"street/sidewalk width, curb & ROW, bike access, community input"
+3,42101028200,Census Tract 282; Philadelphia County; Pennsylvania,4.4,True,1.2864181507898418,4775.0,7504.0,"street/sidewalk width, curb & ROW, bike access, community input"
+4,42101024100,Census Tract 241; Philadelphia County; Pennsylvania,4.25,True,1.1654946378760047,1488.0,1639.0,"street/sidewalk width, curb & ROW, bike access, community input"
+5,42101019700,Census Tract 197; Philadelphia County; Pennsylvania,4.2,False,0.890199425684352,7050.0,1067.0,"street/sidewalk width, curb & ROW, bike access, community input"
+6,42101028300,Census Tract 283; Philadelphia County; Pennsylvania,4.1000000000000005,True,0.7949003019810925,5915.0,1231.0,"street/sidewalk width, curb & ROW, bike access, community input"
+7,42101024200,Census Tract 242; Philadelphia County; Pennsylvania,3.9500000000000006,False,0.6542415857903969,5367.0,592.0,"street/sidewalk width, curb & ROW, bike access, community input"
+8,42101028700,Census Tract 287; Philadelphia County; Pennsylvania,3.9000000000000004,True,1.2931196744453042,2514.0,349.0,"street/sidewalk width, curb & ROW, bike access, community input"
+9,42101028500,Census Tract 285; Philadelphia County; Pennsylvania,3.85,True,1.324094016501843,2533.0,258.0,"street/sidewalk width, curb & ROW, bike access, community input"
